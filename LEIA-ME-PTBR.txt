@@ -1,0 +1,28 @@
+SUBWAY MINI TIMER — projeto para gerar APK
+
+O que este pacote faz:
+- Cria uma pequena janela flutuante Android.
+- Mostra cronômetro com centésimos.
+- Permite arrastar pela barra superior.
+- Tem START, STOP, RESET e MOEDA manuais.
+
+O que NÃO faz:
+- Não detecta moedas automaticamente no Subway Surfers.
+- Não é um APK pronto. É o projeto-fonte com uma automação para compilar na nuvem.
+
+COMO GERAR O APK PELO GITHUB (sem PC):
+1. Entre em github.com pelo navegador e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo chamado SubwayMiniTimer.
+3. Envie TODOS os arquivos e pastas deste ZIP para o repositório, mantendo os caminhos.
+4. Abra a aba Actions do repositório.
+5. Se aparecer uma confirmação para permitir Actions, autorize.
+6. Escolha "Build Subway Mini Timer APK" e toque em Run workflow.
+7. Aguarde o processo terminar com marca verde.
+8. Abra a execução concluída e baixe o artefato "Subway-Mini-Timer-debug".
+9. Extraia o ZIP baixado do artefato; dentro estará app-debug.apk.
+10. Instale o APK. Depois abra o app, permita "Aparecer sobre outros apps" e toque em "Abrir janela flutuante".
+
+IMPORTANTE:
+- Só instale o APK que você mesmo gerou a partir deste código.
+- O Android pode pedir autorização para instalar apps dessa origem.
+- Este é um protótipo simples. O botão MOEDA pausa manualmente; não existe leitura automática da moeda.
